@@ -1,346 +1,5 @@
 {
  "_info": "Notes de contexte recherchées sur le web (absences, compos, ambiance). Clé = nom du match Betclic. 'adj' = ajustement en points de % de la victoire de l'équipe à domicile (borné à ±3 par le script). 'date' = jour du match (UTC). Ne rien inventer : chaque note cite ses sources.",
- "Marseille - Levski Sofia": {
-  "date": "2026-11-26",
-  "adj": 0,
-  "short": "5e journée de C3 : l'OM sans Emerson ni Cornelius, Højbjerg incertain (malade) ; Levski privé de Kirilov",
-  "absents": {
-   "home": [
-    "Emerson Palmieri (genou, opéré le 2/11)",
-    "Derek Cornelius (blessé)",
-    "Højbjerg (incertain, malade)",
-    "Timothy Weah (hors groupe)",
-    "Geoffrey Kondogbia (hors groupe)"
-   ],
-   "away": [
-    "Radoslav Kirilov (genou)",
-    "Serginho (adducteurs)"
-   ]
-  },
-  "lineups": {
-   "home": "De Lange ; Weah, Egan-Riley, Aguerd, Garcia ; Højbjerg (ou Kondogbia), Nnadi ; Harit, Abdelli, Paixão ; Gouiri (4-2-3-1, Genesio)",
-   "away": "Vutsov ; Neves, Dimitrov, Makoun, Maicon ; Grujić, Serginho ; Moubarik, Soula, Bala ; Reinaldo (4-2-3-1, Velázquez, selon TopMercato)"
-  },
-  "mood": "L'OM reçoit au Vélodrome après une défaite contre Le Mans en championnat (Paixão et Gouiri buteurs) et doit encore prendre des points pour viser les barrages. Bouras et Mitkov sont revenus de blessure côté Levski lors de la victoire contre le Lokomotiv Sofia. Seul précédent entre les deux clubs en 2005.",
-  "sources": [
-   {
-    "label": "TopMercato (pronostic)",
-    "url": "https://www.topmercato.com/2156799-pronostic-marseille-vs-levski-sofia-26-11-2026/"
-   },
-   {
-    "label": "Football Club de Marseille (onze probable)",
-    "url": "https://www.footballclubdemarseille.fr/om-actualites/om-levski-sofia-les-probables-titulaires-marseillais.html"
-   },
-   {
-    "label": "Made in Foot / Ouest-France (entraînement)",
-    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-deux-joueurs-importants-absents-de-l-entrainement-avant-la-reception-du-levski-sofia-547008.html"
-   },
-   {
-    "label": "FotMob",
-    "url": "https://www.fotmob.com/fr/matches/marseille-vs-levski-sofia/2gbnuk"
-   },
-   {
-    "label": "Maxifoot (compos probables)",
-    "url": "https://news.maxifoot.fr/c3/marseille-levski-sofia-les-compos-prob-foot-468395.htm"
-   },
-   {
-    "label": "Fakti.bg (Serginho forfait)",
-    "url": "https://fakti.bg/en/sport/1104075-serginho-to-miss-levskis-match-against-marseille-as-well"
-   }
-  ]
- },
- "Olympiakos - Milan AC": {
-  "date": "2026-11-26",
-  "adj": 1,
-  "short": "Milan (28e, 3 pts) décimé : 9 blessés dont Modric, Pavlovic, Bartesaghi ; Olympiakos invaincu (10 pts) mais sans Bailey ni El Kaabi",
-  "absents": {
-   "home": [
-    "Bailey",
-    "El Kaabi",
-    "Hezze",
-    "Puerta",
-    "Chiquinho",
-    "Yazici",
-    "Scipioni (non inscrit liste UEFA)"
-   ],
-   "away": [
-    "Modric",
-    "Pavlovic",
-    "Bartesaghi",
-    "Camarda",
-    "Gabbia",
-    "Saelemaekers",
-    "Chukwueze",
-    "Loftus-Cheek",
-    "P. Terracciano"
-   ]
-  },
-  "lineups": {
-   "home": "Ortega ; Saliakas, Retsos, Pirola, Bruno ; Freuler, Gustavo Sá ; Gelson Martins, Fortounis, Jota Silva ; Gonzalez (4-2-3-1, selon Sky Sport)",
-   "away": "Maignan ; Gila, De Winter, Diawara, Estupiñán ; Moreira, Jashari, Rabiot, Pulisic ; Hutchinson ; Gonçalo Ramos (4-4-1-1, Amorim)"
-  },
-  "mood": "Milan n'a gagné qu'une fois en 4 matchs de C3 (à Salzbourg) et n'a plus marqué depuis ; la qualification est en danger et le club en fait une priorité. Maignan revient de suspension, Tomori a repris l'entraînement (option en 2e période selon Goal). L'Olympiakos est invaincu (victoires contre Jagiellonia, Marseille, Sparta Prague, nul 0-0 contre Rennes).",
-  "sources": [
-   {
-    "label": "Sky Sport (probabili formazioni)",
-    "url": "https://sport.sky.it/calcio/europa-league/2026/11/25/olympiacos-milan-probabili-formazioni-5-giornata"
-   },
-   {
-    "label": "Sky Sport (Bartesaghi infortunato)",
-    "url": "https://sport.sky.it/calcio/europa-league/2026/11/25/bartesaghi-infortunio-milan-news"
-   },
-   {
-    "label": "Goal.com (Camarda, Tomori)",
-    "url": "https://www.goal.com/en/news/milan-suffer-another-setback-as-camarda-has-ankle-problem-tomori-returns-to-training-predicted-line-up-for-olympiacos/blt4b1a342a297e061e"
-   },
-   {
-    "label": "Goal.com Italia (formazioni)",
-    "url": "https://www.goal.com/it/notizie/formazioni-olympiacos-milan-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/bltb256716ba97e6aa8"
-   },
-   {
-    "label": "Sports Mole (preview)",
-    "url": "https://www.sportsmole.co.uk/football/olympiacos/europa-league/preview/olympiacos-vs-ac-milan-prediction-team-news-lineups_609768.html"
-   }
-  ]
- },
- "Dinamo Zagreb - Bayer Leverkusen": {
-  "date": "2026-11-26",
-  "adj": 0.5,
-  "short": "Choc 9e (7 pts) contre 7e (9 pts) : Dinamo sur 3 victoires de rang sous Leko, sans McKenna ni Mudrazija ; Leverkusen sans Terrier",
-  "absents": {
-   "home": [
-    "Scott McKenna (muscle)",
-    "Robert Mudrazija (blessé)"
-   ],
-   "away": [
-    "Martin Terrier (ischio)",
-    "Kennet Eichhorn (reprise progressive)",
-    "Boniface et Oermann (non inscrits en C3)",
-    "Guela Doué (mollet, retour possible)"
-   ]
-  },
-  "lineups": {
-   "home": "Kotarski ; Valinčić, Galešić, Domínguez, Goda ; Kačavenda, Mišić, Stojković ; Lisica, Beljo, Oršić",
-   "away": "Flekken ; Quansah, Tapsoba, Medina, Gutiérrez ; Andrich, García ; Hofmann, Maza, Moreira ; Schick (Martínez)"
-  },
-  "mood": "Dinamo, invaincu depuis l'arrivée de Jerko Leko (2-0 à Sunderland, 3-1 à Varaždin, 3-2 contre Istra), n'a perdu qu'une fois à Maksimir depuis février (2-4 contre NEC). Leverkusen a gagné ses 3 premiers matchs de C3 sans encaisser puis perdu 0-1 contre Marseille, avant de battre Cologne (2-1) et Paderborn (4-0). Dion Beljo co-meilleur buteur de la C3.",
-  "sources": [
-   {
-    "label": "Sports Mole (preview)",
-    "url": "https://www.sportsmole.co.uk/football/dinamo-zagreb/europa-league/preview/dinamo-zagreb-vs-b-leverkusen-prediction-team-news-lineups_609792.html"
-   },
-   {
-    "label": "Bundesliga.com (live blog/preview)",
-    "url": "https://www.bundesliga.com/en/bundesliga/news/dinamo-zagreb-bayer-leverkusen-live-europa-league-blog-preview-report-maza-quansah-40064"
-   },
-   {
-    "label": "Baykusen (voraussichtliche Aufstellung)",
-    "url": "https://www.baykusen.de/bayer-leverkusen-voraussichtliche-aufstellung-gegen-dinamo-zagreb/"
-   },
-   {
-    "label": "Yahoo Sports (preview)",
-    "url": "https://sports.yahoo.com/soccer/articles/gnk-dinamo-zagreb-vs-bayer-070500745.html"
-   }
-  ]
- },
- "Lyon - Lillestrøm SK": {
-  "date": "2026-11-26",
-  "adj": 0,
-  "short": "OL (13e, 7 pts) face à Lillestrøm (34e, 1 pt) : retour d'Openda, mais sans Bidstrup, Mata, Sulc, Morton",
-  "absents": {
-   "home": [
-    "Mads Bidstrup (pied, ménagé)",
-    "Clinton Mata (muscle)",
-    "Pavel Sulc",
-    "Tyler Morton (opéré, retour février)",
-    "Mohamed Ouédraogo"
-   ],
-   "away": [
-    "Espen Garnas (blessé)",
-    "Lars Ranger (incertain)",
-    "Daniel Bassi (incertain)"
-   ]
-  },
-  "lineups": {
-   "home": "Greif ; Athekame, Bacher, Kluivert, Abner ; Tessmann, Tolisso (+ remplaçant de Bidstrup, forfait, annoncé titulaire par Sport.fr/Flashscore) ; Duranville, Merah, Nakamura (Vicens)",
-   "away": "Dahlberg ; Ranger (ou Ottesen), Gabrielsen, Kristiansen, Paintsil ; Ibrahimaj, Ottosson, Nyheim ; Va, Gulbrandsen, Kitolano (Ødegaard)"
-  },
-  "mood": "Vainqueur 1-0 à Lille pour la première de Carlos Vicens, l'OL peut intégrer le top 8. Lillestrøm n'a pris qu'un point en C3 (2 buts marqués, 10 encaissés, 0-6 contre la Real Sociedad) mais reste sur 5 victoires de rang en Eliteserien (3e). Première confrontation officielle entre les deux clubs. Bidstrup ménagé avant le choc contre Monaco dimanche.",
-  "sources": [
-   {
-    "label": "Made in Gones / Ouest-France (groupe)",
-    "url": "https://madeingones.ouest-france.fr/infos/article-ol-lois-openda-fait-son-grand-retour-mais-quatre-joueurs-importants-manquent-a-l-appel-face-a-lillestrom-546986.html"
-   },
-   {
-    "label": "Maxifoot",
-    "url": "https://news.maxifoot.fr/lyon/2-forfaits-et-1-retour-contre-lillestrom-foot-468354.htm"
-   },
-   {
-    "label": "Flashscore",
-    "url": "https://www.flashscore.fr/actualites/football-ligue-europa-lyon-lillestr-m-ou-regarder-le-match-de-ligue-europa-heure-et-compos/tCRhAIFD/"
-   },
-   {
-    "label": "Sport.fr (compos probables)",
-    "url": "https://www.sport.fr/football/ol-lillestrom-les-compos-probables-avec-duranville-et-nakamura-1505083.shtm"
-   }
-  ]
- },
- "NEC Nimègue - Rennes": {
-  "date": "2026-11-26",
-  "adj": 0,
-  "short": "Rennes (17e, 6 pts, invaincu en C3) sans Rongier ni Camara, sans victoire depuis un mois ; NEC (12e, 7 pts) privé de 4 blessés",
-  "absents": {
-   "home": [
-    "Sandler",
-    "Schuurs",
-    "Nuytinck",
-    "Moslih (blessés)",
-    "Bakker, Hansen-Aaroen, Tahaui (non qualifiés)"
-   ],
-   "away": [
-    "Valentin Rongier (blessé)",
-    "Mahdi Camara (blessé)"
-   ]
-  },
-  "lineups": {
-   "home": "Crettaz ; Bras, Kaplan, Fonville ; Kers, Nejasmic, Lebreton, Thomas ; Chery, Tadic ; Linssen (3-4-2-1, Schreuder)",
-   "away": "Samba ; Ait Boudlal, Cresswell, Oliveira ; Reynolds, Szymanski, Thomasson, Cissé, Nagida ; Lepaul, Al-Tamari (3-5-2, Haise)"
-  },
-  "mood": "Rennes n'a plus gagné depuis le 3-0 contre Strasbourg le 25 octobre, n'a marqué que 4 buts en 4 matchs de C3 et a perdu 3 de ses 5 derniers déplacements en L1. Frankowski est de retour dans le groupe, Lepaul attendu titulaire. Le NEC a battu le Dinamo Zagreb et l'Omonia en C3 et reste sur un succès à Utrecht puis un 4-1 contre le PSV après une longue série sans victoire en Eredivisie.",
-  "sources": [
-   {
-    "label": "Ouest-France (compos probables et absents)",
-    "url": "https://www.ouest-france.fr/sport/football/stade-rennais/nec-nimegue-stade-rennais-les-compositions-probables-et-les-absents-45e95180-e927-11f1-86c1-70195b4d2e52"
-   },
-   {
-    "label": "Ouest-France (groupe rennais)",
-    "url": "https://www.ouest-france.fr/sport/football/stade-rennais/stade-rennais-sans-mahdi-camara-ni-valentin-rongier-a-nimegue-premiere-convocation-pour-ruben-lomet-3d5df5ea-e8da-11f1-86c1-70195b4d2e52"
-   },
-   {
-    "label": "Sport.fr (compos probables)",
-    "url": "https://www.sport.fr/football/ligue-europa-compos-probables-pour-nec-nimegue-rennes-jeudi-a-21h-avec-rongier-en-suspens-un-duel-al-tamari-lepaul-et-une-defense-a-cinq-qui-interroge-1504863.shtm"
-   }
-  ]
- },
- "Juventus - Omonia Nicosie": {
-  "date": "2026-11-26",
-  "adj": -1,
-  "short": "Juventus (5e, 10 pts, invaincue) fait tourner avant Côme : Neto, Ekhator titulaires, Kolo Muani et Woltemade sur le banc",
-  "absents": {
-   "home": [
-    "Kalulu (cuisse)",
-    "Nico González (mollet)",
-    "Yıldız (pied)",
-    "Locatelli (ménisque)",
-    "Thuram (blessé)",
-    "Grabara (ligaments croisés)"
-   ],
-   "away": [
-    "Carel Eiting (genou)"
-   ]
-  },
-  "lineups": {
-   "home": "Neto ; Gatti, Bremer, Lucumí ; McKennie, Douglas Luiz, Sarr, Cambiaso ; Conceição, Ekhator, Boga (3-4-3, Spalletti)",
-   "away": "Kaminski ; Mayambela, Coulibaly, Šatka, Duverne ; Andreou, Tănase, Marić ; Ewandro, Diony, Montnor (4-3-3, Berg)"
-  },
-  "mood": "La Juve, victorieuse 4-0 contre Venezia, peut se rapprocher du top 8 (victoires contre NEC, Celta, AZ ; nul contre Rennes) mais Spalletti opère un large turnover avant le déplacement à Côme (Vicario, Koopmeiners, Kolo Muani, Woltemade au repos ; TMW évoque aussi Bremer ménagé). L'Omonia (18e, 6 pts) a battu Celta et Celje, perdu contre Benfica et NEC ; 4e en championnat chypriote après un 1-1 contre l'APOEL.",
-  "sources": [
-   {
-    "label": "Sky Sport (probabili formazioni)",
-    "url": "https://sport.sky.it/calcio/europa-league/2026/11/25/juventus-omonia-nicosia-probabili-formazioni-5-giornata"
-   },
-   {
-    "label": "Goal.com Italia (formazioni)",
-    "url": "https://www.goal.com/it/notizie/formazioni-juventus-omonia-nicosia-le-ultime-sulla-partita-e-dove-vederla-in-tv-e-streaming/blt7c0aacc49d176a44"
-   },
-   {
-    "label": "TuttoMercatoWeb",
-    "url": "https://www.tuttomercatoweb.com/probabili-formazioni/juventus-omonia-probabili-formazioni-neto-titolare-chance-ekhator-2297481"
-   },
-   {
-    "label": "ANSA (Spalletti)",
-    "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/11/25/europa-league-spalletti-ci-arriviamo-bene-allenamenti-vengono-meglio_10bf23e6-5f2a-498d-8670-23909d81f978.html"
-   },
-   {
-    "label": "FotMob (absents)",
-    "url": "https://www.fotmob.com/matches/omonia-nicosia-vs-juventus/2npadm"
-   }
-  ]
- },
- "Crystal Palace - Real Sociedad": {
-  "date": "2026-11-26",
-  "adj": -1,
-  "short": "Premier match à domicile de Thomas Frank : Palace (dernier de PL, 5 défaites de rang) sans Wharton (suspendu), Sarr, Riad, Tomiyasu",
-  "absents": {
-   "home": [
-    "Adam Wharton (suspendu)",
-    "Ismaïla Sarr (aine)",
-    "Chadi Riad (genou)",
-    "Takehiro Tomiyasu (mollet)",
-    "Óscar Mingueza (incertain)"
-   ],
-   "away": [
-    "Álvaro Odriozola (genou)",
-    "Ander Barrenetxea (ischio, opéré)"
-   ]
-  },
-  "lineups": {
-   "home": "Henderson ; Khalaili, Canvot, Richards, Chilwell ; Timber, Doucouré, Hughes ; Pino, McNeil ; Strand Larsen (selon Sports Mole ; Mateta disponible en C3)",
-   "away": "Remiro ; Aramburu, Martín, Zubeldia, Gómez ; Gorrotxategi, Soler ; Kubo, Sučić, Guedes ; Oyarzabal (Matarazzo, selon Sports Mole)"
-  },
-  "mood": "Les deux équipes ont 5 points (21e et 20e). Palace a perdu 3-2 à Coventry pour la première de Frank, a encaissé au moins 2 buts dans 11 de ses 17 matchs, mais reste invaincu sur ses 8 derniers matchs européens à domicile. Frank appelle à une ambiance « à tout casser ». La Real (5e de Liga) a perdu 3-2 à Racing Santander et n'a gagné qu'un de ses 11 derniers matchs contre des clubs anglais.",
-  "sources": [
-   {
-    "label": "BBC Sport (conférence Thomas Frank)",
-    "url": "https://www.bbc.com/sport/football/articles/cm5y1g4e8zp6o"
-   },
-   {
-    "label": "Sports Mole (preview)",
-    "url": "https://www.sportsmole.co.uk/football/crystal-palace/europa-league/preview/crystal-palace-vs-real-sociedad-prediction-team-news-lineups_609735.html"
-   }
-  ]
- },
- "Heart of Midlothian - AS Monaco": {
-  "date": "2026-11-26",
-  "adj": 1,
-  "short": "Monaco (3/3 en C4) sans Brunner, Köhn, Salisu, Golovin, Fati, Idumbo ; Hearts (1 pt) sort d'un 8-0 à Dundee, Spittal de retour",
-  "absents": {
-   "home": [
-    "Kabashi et Ageu (non inscrits liste UEFA)",
-    "Craig Halkett (retour janvier)",
-    "Oisin McEntee",
-    "Calvin Miller",
-    "Malachi Fagan-Walcott"
-   ],
-   "away": [
-    "Paris Brunner (ischio)",
-    "Philipp Köhn (gêne musculaire)",
-    "Mohammed Salisu (genou)",
-    "Aleksandr Golovin (soins)",
-    "Ansu Fati (soins)",
-    "Stanis Idumbo (réathlétisation)"
-   ]
-  },
-  "lineups": {
-   "home": "Non communiquée par une source fiable",
-   "away": "Non communiquée par une source fiable"
-  },
-  "mood": "Hearts n'a gagné aucun de ses 9 matchs européens cette saison (32e, 1 point) et reste sur 4 matchs sans victoire à Tynecastle, mais arrive en confiance après le 8-0 à Dundee (doublé de Kabore). Vrancken compte 16 joueurs de champ disponibles et croit encore à la qualification. Monaco a gagné ses 3 matchs de C4 (7 buts pour, 1 contre) mais reste sur 6 matchs sans victoire en L1 et 3 déplacements sans succès ; groupe de 24 avec 10 jeunes de l'Academy.",
-  "sources": [
-   {
-    "label": "AS Monaco (groupe et point médical)",
-    "url": "https://www.asmonaco.com/fr/news/le-groupe-de-l-as-monaco-pour-affronter-heart-of-midlothian-en-ligue-conference"
-   },
-   {
-    "label": "BBC Sport (conférence Vrancken)",
-    "url": "https://www.bbc.com/sport/articles/c9e853266rg4o"
-   },
-   {
-    "label": "Sports Mole (preview)",
-    "url": "https://www.sportsmole.co.uk/football/hearts/europa-conference-league/preview/hearts-vs-monaco-prediction-team-news-lineups_609756.html"
-   }
-  ]
- },
  "Nottingham Forest - Chelsea": {
   "date": "2026-11-27",
   "adj": 0,
@@ -677,6 +336,232 @@
    {
     "label": "Sky Sport",
     "url": "https://sport.sky.it/calcio/serie-a/2026/11/27/torino-lazio-probabili-formazioni-13-giornata"
+   }
+  ]
+ },
+ "Arsenal - Manchester City": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "Choc au sommet : Arsenal sans Saka (Raya incertain) ; City sans Semenyo, Cherki en question",
+  "absents": {
+   "home": [
+    "Saka",
+    "Zubimendi",
+    "Raya (incertain)"
+   ],
+   "away": [
+    "Semenyo",
+    "Cherki (en question)"
+   ]
+  },
+  "lineups": {
+   "home": "Kepa ; Timber, Konsa, Gabriel, Calafiori ; Rice, Guimaraes ; Madueke, Ødegaard, Eze ; Havertz (4-2-3-1)",
+   "away": "Donnarumma ; Khusanov, Dias, Guehi, O'Reilly ; Anderson, Bouaddi ; Ndiaye, Foden/Cherki, Doku ; Haaland (4-2-3-1)"
+  },
+  "mood": "12e journée de Premier League, Arsenal (champion en titre, leader) reçoit City à l'Emirates.",
+  "sources": [
+   {
+    "label": "Sport.fr",
+    "url": "https://www.sport.fr/football/premier-league-compos-probables-pour-arsenal-manchester-city-dimanche-a-17h30-avec-saka-et-raya-forfaits-cherki-en-question-et-un-choc-au-sommet-1506081.shtm"
+   },
+   {
+    "label": "Arsenal.com",
+    "url": "https://www.arsenal.com/news/preview-arsenal-v-manchester-city-aXLun3X7jvs4"
+   }
+  ]
+ },
+ "Everton - Liverpool": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "Derby de la Mersey : Everton sans Tarkowski (suspendu) ; Liverpool sans Gakpo, Ekitiké, Bradley, Leoni",
+  "absents": {
+   "home": [
+    "Tarkowski (suspendu)"
+   ],
+   "away": [
+    "Gakpo",
+    "Ekitiké",
+    "Bradley",
+    "Leoni",
+    "Gravenberch (très peu probable)",
+    "Muñoz (incertain, genou)"
+   ]
+  },
+  "lineups": {
+   "home": "Pickford ; O'Brien, Keane, Branthwaite, Mykolenko ; Armstrong, Garner, Röhl, Dewsbury-Hall, Grealish ; Barry",
+   "away": "Alisson ; Araújo, Jacquet, van Dijk, Kerkez ; Mac Allister, Szoboszlai, Barcola, Wirtz, Ngumoha ; Isak"
+  },
+  "mood": "Keane et O'Brien disponibles pour pallier l'absence de Tarkowski ; Grealish de retour.",
+  "sources": [
+   {
+    "label": "Dave Sport",
+    "url": "https://dave.sport/news/everton-liverpool-team-news-november-2026/"
+   },
+   {
+    "label": "Sport.fr",
+    "url": "https://www.sport.fr/football/premier-league-compos-probables-pour-everton-liverpool-dimanche-a-13h00-avec-ekitike-absent-barcola-titulaire-et-grealish-de-retour-mais-pas-dans-le-onze-1506075.shtm"
+   }
+  ]
+ },
+ "AJ Auxerre - OM": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "12e journée de L1 : Auxerre sans Okoh, Dioussé, Fofana, Namaso, Sy ; OM sans Cornelius ni Emerson, Weah et Kondogbia incertains",
+  "absents": {
+   "home": [
+    "Okoh",
+    "Dioussé",
+    "Fofana",
+    "Namaso",
+    "Sy"
+   ],
+   "away": [
+    "Cornelius",
+    "Emerson Palmieri",
+    "Weah (incertain)",
+    "Kondogbia (incertain)"
+   ]
+  },
+  "lineups": {
+   "home": "Nardi ; Diomandé, Siwe, Tuanzebe ; Senaya, Ahamada, Danois, Oppegard ; Faivre, Archer, Labeau-Lascary",
+   "away": "De Lange ; Weah (ou Bezahaf), Egan-Riley, Aguerd, Garcia ; Nnadi, Højbjerg ; Harit, Abdelli, Paixão ; Gouiri"
+  },
+  "mood": "L'OM vient de perdre contre Le Mans puis de battre Levski Sofia en C3 ; calendrier resserré.",
+  "sources": [
+   {
+    "label": "FCM",
+    "url": "https://www.footballclubdemarseille.fr/om-actualites/auxerre-om-compositions-probables-scenario-29-novembre-2026.html"
+   },
+   {
+    "label": "Sport.fr",
+    "url": "https://www.sport.fr/football/ligue-1-compos-probables-pour-auxerre-om-dimanche-a-15h-avec-weah-en-doute-hojbjerg-en-soutien-et-un-auxerre-qui-cherche-lexploit-1506066.shtm"
+   }
+  ]
+ },
+ "Feyenoord - Ajax Amsterdam": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "Feyenoord sans St. Juste, Nieuwkoop, Beelen, Bos, Wessels ; Ajax sans Mokio et Dolberg",
+  "absents": {
+   "home": [
+    "St. Juste",
+    "Nieuwkoop",
+    "Beelen",
+    "Bos",
+    "Wessels",
+    "Moder (incertain)"
+   ],
+   "away": [
+    "Mokio",
+    "Dolberg",
+    "Adingra (incertain)",
+    "Tsygankov (incertain)"
+   ]
+  },
+  "lineups": {
+   "home": "Kastenmeier ; Read, Kraaijeveld, Watanabe, Mármol ; Zechiël, Targhalline, Vanhoutte ; Hadj Moussa, Ferri, Valente",
+   "away": "Ter Stegen ; Rosa, Bouwman, Baas, Wijndal ; Bissouma, Amrabat, Klaassen ; Bounida, Arokodare, Gloukh"
+  },
+  "mood": "Feyenoord n'a plus gagné depuis fin octobre (5 défaites sur les 7 derniers matchs officiels) et encaisse depuis 9 matchs.",
+  "sources": [
+   {
+    "label": "Eurosport NL",
+    "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/feyenoord-vs-ajax-voorspelling-tips-en-odds-29-11-26/"
+   },
+   {
+    "label": "Opstelling Vandaag",
+    "url": "https://opstellingvandaag.nl/eredivisie/feyenoord-ajax-29-11-2026/"
+   }
+  ]
+ },
+ "Borussia Dortmund - Bayer Leverkusen": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "BVB sans Can, Inácio, Konstantelias, Lerma ; Leverkusen sans Eichhorn et Terrier",
+  "absents": {
+   "home": [
+    "Can (croisés)",
+    "Inácio (ménisque)",
+    "Konstantelias (croisés)",
+    "Lerma (musculaire)"
+   ],
+   "away": [
+    "Eichhorn",
+    "Terrier (musculaire)"
+   ]
+  },
+  "lineups": {
+   "home": "Kobel ; Gadou, Anton, Schlotterbeck, Svensson ; Karetsas, Bellingham, Veerman, Nmecha, Beier ; Guirassy",
+   "away": "Flekken ; Quansah, Tapsoba, Medina, Gutiérrez ; Fernández, García ; Tella, Maza, Moreira ; Schick"
+  },
+  "mood": "",
+  "sources": [
+   {
+    "label": "Bundesliga.com",
+    "url": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-11-spieltag-ausfalle-verletzungen-sperren-40151"
+   },
+   {
+    "label": "BVB.de",
+    "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/11/27/Kovac-vor-Leverkusen-Gegen-Dortmund-ist-es-schwierig-zu-spielen.html"
+   }
+  ]
+ },
+ "OL - AS Monaco": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "OL privé de six joueurs (Morton, Sulc, Ouédraogo, Bidstrup, Mata, Duranville) ; Openda de retour sur le banc",
+  "absents": {
+   "home": [
+    "Morton",
+    "Sulc",
+    "Ouédraogo",
+    "Bidstrup",
+    "Mata",
+    "Duranville"
+   ],
+   "away": []
+  },
+  "lineups": {
+   "home": "Greif ; Athekame, Bacher, Niakhaté, Abner ; Nartey, Tessmann, Tolisso ; Nuamah, Merah, Nakamura",
+   "away": ""
+  },
+  "mood": "Openda de retour mais devrait entrer en cours de jeu ; Vicens vise la durée.",
+  "sources": [
+   {
+    "label": "Ouest-France Madeinfoot",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ol-six-absents-dans-le-groupe-lyonnais-pour-la-reception-de-l-as-monaco-547366.html"
+   },
+   {
+    "label": "Ligue1.com",
+    "url": "https://ligue1.com/fr/articles/l1_article_5704-les-compositions-probables-ligue-1-2026-2027"
+   }
+  ]
+ },
+ "FC Porto - Sporting Portugal": {
+  "date": "2026-11-29",
+  "adj": 0,
+  "short": "Clássico : Porto sans Smalling, Vasco Sousa et Gabri Mec ; Sporting à effectif complet",
+  "absents": {
+   "home": [
+    "Chris Smalling",
+    "Vasco Sousa",
+    "Gabri Mec"
+   ],
+   "away": []
+  },
+  "lineups": {
+   "home": "Diogo Costa ; Alberto Costa, Kiwior, Bednarek, Zaidu ; Rosário, Froholdt, Gabri Veiga ; Pepê, André Silva, Pietuszewski",
+   "away": "Kaique ; Fresneda, Quaresma, Inácio, Maxi Araújo ; Silas, Altimira, Doumbia ; Catamo, Suárez, Irankunda"
+  },
+  "mood": "",
+  "sources": [
+   {
+    "label": "Maisfutebol",
+    "url": "https://maisfutebol.iol.pt/liga/fc-porto/fc-porto-tres-ausentes-no-ultimo-treino-antes-do-classico-com-o-sporting"
+   },
+   {
+    "label": "Zerozero",
+    "url": "https://www.zerozero.pt/noticias/fc-porto-x-sporting-antevisao-ausencias-e-onzes-provaveis/1272085"
    }
   ]
  }
