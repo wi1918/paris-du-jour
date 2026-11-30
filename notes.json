@@ -1,145 +1,5 @@
 {
  "_info": "Notes de contexte recherchées sur le web (absences, compos, ambiance). Clé = nom du match Betclic. 'adj' = ajustement en points de % de la victoire de l'équipe à domicile (borné à ±3 par le script). 'date' = jour du match (UTC). Ne rien inventer : chaque note cite ses sources.",
- "Nottingham Forest - Chelsea": {
-  "date": "2026-11-27",
-  "adj": 0,
-  "short": "Forest sans Domínguez ni Savona ; Chelsea sans James, Hato, João Pedro ni Lacroix, Caicedo apte",
-  "absents": {
-   "home": [
-    "Domínguez (ischio-jambiers)",
-    "Savona (genou)"
-   ],
-   "away": [
-    "Reece James",
-    "Hato",
-    "João Pedro",
-    "Lacroix"
-   ]
-  },
-  "lineups": {
-   "home": "Sels ; Cunha, Milenković, Murillo ; Muñoz, McAtee, Schlager, Williams ; Ndoye, Gibbs-White ; Delap",
-   "away": "Martínez ; Acheampong, Fofana, Colwill, Chavarría ; Caicedo, Henderson ; Estêvão, Palmer, Rogers ; Emegha"
-  },
-  "mood": "Compos probables selon Sports Mole et les sites des clubs ; pas d'élément d'ambiance sourcé au-delà des absences.",
-  "sources": [
-   {
-    "label": "Sports Mole",
-    "url": "https://www.sportsmole.co.uk/football/nottingham-forest/injury-news/team-news/nottingham-forest-vs-chelsea-injury-suspension-list-predicted-xis_609858.html"
-   },
-   {
-    "label": "Chelsea FC (officiel)",
-    "url": "https://www.chelseafc.com/en/news/article/xabi-alonso-confirms-chelsea-team-news-for-nottingham-forest?ssoc=1"
-   }
-  ]
- },
- "Brest - Paris FC": {
-  "date": "2026-11-27",
-  "adj": 0,
-  "short": "Brest sans Chardonnet ni Le Guen, Doumbia de retour, Lala incertain",
-  "absents": {
-   "home": [
-    "Chardonnet (mollet)",
-    "Le Guen (jambe cassée)",
-    "Lala (genou, incertain)"
-   ],
-   "away": []
-  },
-  "lineups": {
-   "home": "Selvik ; Zogbé (ou Lala), Tousart, Lloris, Locko ; Magnetti, Chotard ; Edjouma, Doumbia, Mboup ; Ajorque",
-   "away": ""
-  },
-  "mood": "Brest, 6e de Ligue 1 selon Le Télégramme, mise sur la confiance d'Edjouma. Absents du Paris FC non vérifiés.",
-  "sources": [
-   {
-    "label": "Le Télégramme",
-    "url": "https://www.letelegramme.fr/sports/football/stade-brestois/brest-paris-fc-les-compositions-probables-7167025.php"
-   },
-   {
-    "label": "Ouest-France",
-    "url": "https://www.ouest-france.fr/sport/football/stade-brestois/stade-brestois-paris-fc-capitaliser-sur-la-confiance-de-noah-edjouma-kamory-doumbia-de-retour-les-compositions-probables-6d16b342-e99f-11f1-86c1-70195b4d2e52"
-   }
-  ]
- },
- "Werder Brême - Borussia M'gladbach": {
-  "date": "2026-11-27",
-  "adj": -1,
-  "short": "Werder avec sept absents ; Gladbach sans Kleindienst, Leopold, Leszczyński ni Ullrich",
-  "absents": {
-   "home": [
-    "Grüll",
-    "Musah",
-    "Ndiaye",
-    "Stage",
-    "Topp",
-    "Agu (incertain)",
-    "Alvero (incertain)",
-    "Njinmah (incertain)"
-   ],
-   "away": [
-    "Kleindienst",
-    "Leopold",
-    "Leszczyński",
-    "Ullrich",
-    "Bolin (incertain)",
-    "Hack (incertain)",
-    "Hashioka (incertain)"
-   ]
-  },
-  "lineups": {
-   "home": "Hein ; Arthur, Pieper, Friedl, Deman ; Regeer, Reis ; Dinkçi, Chuki, Njinmah ; Füllkrug",
-   "away": "Batz ; Diks, Sander, Chiarodia ; Scally, Uno, Neuhaus, Castrop ; Hack, Mohya ; Machino"
-  },
-  "mood": "Werder diminué par l'infirmerie ; Weiser proche d'un retour dans le groupe.",
-  "sources": [
-   {
-    "label": "Bundesliga.com",
-    "url": "https://www.bundesliga.com/en/bundesliga/news/team-news-line-ups-2026-27-bayern-dortmund-fantasy-20707"
-   },
-   {
-    "label": "Tu Futbolero",
-    "url": "https://www.tufutbolero.com/fr/actualites/werder-breme-gladbach-le-werder-arrive-avec-sept-absents-fcccf0"
-   },
-   {
-    "label": "SV Werder Bremen",
-    "url": "https://www.werder.de/news/maenner/2026-2027/personal-26112026"
-   }
-  ]
- },
- "Venezia - Bologne": {
-  "date": "2026-11-27",
-  "adj": 0,
-  "short": "Venezia sans Sverko, Adorante, Correia ni Franjic ; Bologne sans Miranda, Enem, Holm, Happonen ni De Silvestri",
-  "absents": {
-   "home": [
-    "Sverko",
-    "Adorante",
-    "Correia",
-    "Franjic"
-   ],
-   "away": [
-    "Miranda",
-    "Enem",
-    "Holm",
-    "Happonen",
-    "De Silvestri"
-   ]
-  },
-  "lineups": {
-   "home": "Stankovic ; Halhal, Moreno, Juan Jesus ; Hainaut, Perez, Sohm, Busio, Haps ; Lauberbach, Adams",
-   "away": "Skorupski ; Darmian, Casale, Theate ; Zortea, Ferguson, Pobega, Bernardeschi ; Orsolini, Cambiaghi ; Odgaard"
-  },
-  "mood": "13e journée de Serie A ; compos probables Eurosport.",
-  "sources": [
-   {
-    "label": "Eurosport Italia",
-    "url": "https://www.eurosport.it/calcio/serie-a/2026-2027/venezia-bologna-probabili-formazioni-statistiche-quando-e-dove-vederla_sto23358976/story.shtml"
-   },
-   {
-    "label": "Fantacalcio",
-    "url": "https://www.fantacalcio.it/news/calcio-italia/27_11_2026/venezia-bologna-le-probabili-formazioni-e-dove-vederla-in-tv-501207"
-   }
-  ]
- },
  "Paris SG - FC Lorient": {
   "date": "2026-11-28",
   "adj": -0.5,
@@ -562,6 +422,188 @@
    {
     "label": "Zerozero",
     "url": "https://www.zerozero.pt/noticias/fc-porto-x-sporting-antevisao-ausencias-e-onzes-provaveis/1272085"
+   }
+  ]
+ },
+ "Cagliari - Milan AC": {
+  "date": "2026-11-30",
+  "adj": 0,
+  "short": "Milan sans Modrić, Gabbia, Chukwueze, Loftus-Cheek, Saelemaekers, Bartesaghi ni Pavlović ; Cagliari sans Felici ni Liteta",
+  "absents": {
+   "home": [
+    "Felici",
+    "Liteta"
+   ],
+   "away": [
+    "Modrić",
+    "Gabbia",
+    "Chukwueze",
+    "Loftus-Cheek",
+    "Saelemaekers",
+    "Bartesaghi",
+    "Pavlović"
+   ]
+  },
+  "lineups": {
+   "home": "Caprile ; Zé Pedro, Kofler, Juan Rodríguez ; Grandu, Adopo, Winks, Romano, Obert ; Maldini, Mendy",
+   "away": "Maignan ; Gila, De Winter, Tomori, Diawara ; Moreira, Musah, Jashari, Pulisic ; Rabiot ; Gonçalo Ramos"
+  },
+  "mood": "Winks, Adopo et Mendy sont revenus à l'entraînement côté Cagliari ; Milan très diminué en effectif.",
+  "sources": [
+   {
+    "label": "Cagliari Calcio (officiel)",
+    "url": "https://cagliaricalcio.com/en/news/press-conference-mister-pisacane-ahead-of-cagliari-milan/"
+   },
+   {
+    "label": "Tuttosport",
+    "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/11/30-152892269/cagliari-milan_probabili_formazioni_aggiornate_orario_e_dove_vedere_in_tv_e_streaming_la_serie_a"
+   },
+   {
+    "label": "Sempre Milan",
+    "url": "https://sempremilan.com/predicted-xi-cagliari-milan-tomori-changes"
+   }
+  ]
+ },
+ "Lecce - Atalanta": {
+  "date": "2026-11-30",
+  "adj": 0,
+  "short": "Lecce sans Kaba, Ilić ni Pierotti ; Atalanta sans Carnesecchi, Hien, Kossounou, Pompei ni Raspadori",
+  "absents": {
+   "home": [
+    "Kaba",
+    "Ilić",
+    "Pierotti"
+   ],
+   "away": [
+    "Carnesecchi",
+    "Hien",
+    "Kossounou",
+    "Pompei",
+    "Raspadori"
+   ]
+  },
+  "lineups": {
+   "home": "Falcone ; Veiga, Gaspar, Gabriel, Gallo ; Coulibaly, Ngom, Berisha ; N'Dri, Geubbels, Fatah",
+   "away": "Sportiello ; Bellanova, Scalvini, Kristensen, Zappacosta ; Gaetano, Kessie ; Zalewski, De Ketelaere, Rowe ; Krstović"
+  },
+  "mood": "Atalanta annonce jusqu'à six changements avec le retour de cadres (Tuttoatalanta).",
+  "sources": [
+   {
+    "label": "Tuttosport",
+    "url": "https://www.tuttosport.com/news/calcio/serie-a/2026/11/30-152892074/lecce-atalanta_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming"
+   },
+   {
+    "label": "Tuttoatalanta",
+    "url": "https://www.tuttoatalanta.com/zingonia/lecce-atalanta-tornano-big-cambi-raspadori-out-142799"
+   },
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/lecce/preview/lecce-vs-atalanta-prediction-team-news-lineups_610064.html"
+   }
+  ]
+ },
+ "Besiktas - Galatasaray": {
+  "date": "2026-11-30",
+  "adj": 0,
+  "short": "Galatasaray sans Leão (ischio) et probablement sans Osimhen, Buruk suspendu du banc ; Beşiktaş quasi au complet (Agbadou incertain)",
+  "absents": {
+   "home": [
+    "Agbadou (incertain)"
+   ],
+   "away": [
+    "Rafael Leão (ischio-jambiers)",
+    "Osimhen (non attendu)"
+   ]
+  },
+  "lineups": {
+   "home": "Nübel ; Murillo, Djalo, Topçu, Ouattara ; Salih, Černý ; Olaitan, Orkun, Trossard ; Vlahović",
+   "away": "Uğurcan ; Singo, Sánchez, Bardakçı, Jakobs ; Lemina, Torreira ; Yunus, Batrakov, Eren ; Barış Alper"
+  },
+  "mood": "Derby d'Istanbul ; Okan Buruk suspendu de banc.",
+  "sources": [
+   {
+    "label": "Star.com.tr",
+    "url": "https://www.star.com.tr/spor/besiktasin-konugu-galatasaray-derbi-oncesi-iki-takimda-son-durum-haber-2056672/"
+   },
+   {
+    "label": "GZT",
+    "url": "https://www.gzt.com/spor/besiktas-galatasaray-maci-muhtemel-11-bjk-gs-maci-kadrosu-okan-buruk-osimhen-icin-kararini-verdi-besiktasta-eksik-yok-iste-kadrolar-4284330"
+   },
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/besiktas/preview/besiktas-vs-galatasaray-prediction-team-news-lineups_610079.html"
+   }
+  ]
+ },
+ "Espanyol - Getafe": {
+  "date": "2026-11-30",
+  "adj": 0,
+  "short": "Espanyol sans Calatrava, Kike García, Urko González ni Riedel (suspendu) ; Getafe sans Djené (suspendu), Juanmi ni Uche",
+  "absents": {
+   "home": [
+    "Calatrava",
+    "Kike García",
+    "Urko González",
+    "Riedel (suspendu)"
+   ],
+   "away": [
+    "Djené (suspendu)",
+    "Juanmi",
+    "Uche",
+    "Carvajal, Abqar et Boselli indisponibles"
+   ]
+  },
+  "lineups": {
+   "home": "Ángel ; Javi Hernández, Alejandro Santiago, Hartman, Cabrera, Omar ; Roger Hinojo, Pol Lozano, Edu Expósito ; Pere Milla, Roberto Fernández",
+   "away": "David Soria ; Andrés García, Mojica, Valou, Zaid Romero, Gudelj ; Francho, Terrats, Mangala ; Satriano, Ünal"
+  },
+  "mood": "Choc de styles selon Marca ; deux équipes en 5-3-2.",
+  "sources": [
+   {
+    "label": "El País",
+    "url": "https://elpais.com/deportes/resultados/futbol/primera/2026_2027/directo/regular-a-14-6a4496c62a7c182/alineaciones/"
+   },
+   {
+    "label": "Marca",
+    "url": "https://www.marca.com/futbol/primera-division/2026/11/30/espanyol-getafe-choque-estilos-estados.html"
+   },
+   {
+    "label": "OnceProbable",
+    "url": "https://onceprobable.com/noticias/previa-espanyol-getafe-jornada-14"
+   }
+  ]
+ },
+ "Benfica - Famalicao": {
+  "date": "2026-11-30",
+  "adj": 0,
+  "short": "Benfica sans Barreiro ni Aursnes ; Famalicão sans Mattara ni Szűcs",
+  "absents": {
+   "home": [
+    "Leandro Barreiro",
+    "Fredrik Aursnes"
+   ],
+   "away": [
+    "Matheus Mattara",
+    "Tamás Szűcs"
+   ]
+  },
+  "lineups": {
+   "home": "Samuel Soares ; Bah, Tomás Araújo, Lenglet, Dahl ; Palhinha, Sudakov ; Schjelderup, Echeverri, Prestianni ; Pavlidis",
+   "away": "Carević ; Rodrigo Pinheiro, van Breemen, Rofino, Gustavo Garcia ; van de Looi, de Amorim ; Beney, Pedro Santos, Sorriso ; Koutsias"
+  },
+  "mood": "Benfica reçoit après un 0-4 (Dia de Jogo).",
+  "sources": [
+   {
+    "label": "ZeroZero",
+    "url": "https://www.zerozero.pt/noticias/benfica-x-fc-famalicao-antevisao-ausencias-e-onzes-provaveis/1273364"
+   },
+   {
+    "label": "Dia de Jogo",
+    "url": "https://diadejogo.pt/noticias/antevisao-benfica-famalicao-2026-11-26"
+   },
+   {
+    "label": "Record",
+    "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/primeiras-opcoes-de-volta-no-benfica-para-rececao-ao-famalicao"
    }
   ]
  }
