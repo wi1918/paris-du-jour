@@ -407,5 +407,178 @@
     "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/primeiras-opcoes-de-volta-no-benfica-para-rececao-ao-famalicao"
    }
   ]
+ },
+ "Bayern Munich - Hertha Berlin": {
+  "date": "2026-12-01",
+  "adj": -1,
+  "short": "Bayern très amoindri (Kane, Musiala, Gnabry, Neuer, Davies out), Olise incertain",
+  "absents": {
+   "home": [
+    "Kane",
+    "Musiala",
+    "Gnabry",
+    "Neuer",
+    "Davies",
+    "Saibari",
+    "Laimer",
+    "Olise (incertain)"
+   ],
+   "away": []
+  },
+  "lineups": {
+   "home": "Urbig ; Stanisic, Upamecano, Tah, Ito ; Kimmich, Bischof ; Karl, Pavlović, Brown ; Díaz (4-2-3-1)",
+   "away": "Gersbeck ; Zeefuik, Gechter, Kolbe, Pedersen ; Sessa, Seguin ; Adewumi, Thorsteinsson, Brekalo ; Grønning (4-2-3-1)"
+  },
+  "mood": "8e de finale de DFB-Pokal ; Kompany met en garde contre un « finale » face à la Hertha.",
+  "sources": [
+   {
+    "label": "FCBinside",
+    "url": "https://fcbinside.de/2026/12/01/fc-bayern-bsc-liveticker/"
+   },
+   {
+    "label": "swp.de",
+    "url": "https://www.swp.de/sport/sport-mix/fc-bayern-muenchen-aufstellung-heute-startelf-im-dfb-pokal-gegen-hertha-bsc-79802741.html"
+   },
+   {
+    "label": "t-online",
+    "url": "https://www.t-online.de/sport/fussball/id_101553138/fc-bayern-im-dfb-pokal-kompany-warnt-vor-finale-gegen-hertha-bsc.html"
+   }
+  ]
+ },
+ "Inter Milan - Genoa": {
+  "date": "2026-12-01",
+  "adj": 0,
+  "short": "Inter fait tourner (Thuram au repos), sans Bastoni ni Calhanoglu ; Genoa sans Colombo et Baldanzi",
+  "absents": {
+   "home": [
+    "Bastoni",
+    "Calhanoglu",
+    "Bonny",
+    "Josep Martinez"
+   ],
+   "away": [
+    "Colombo",
+    "Baldanzi",
+    "Ostigard (doute)",
+    "Frendrup (doute)"
+   ]
+  },
+  "lineups": {
+   "home": "Provedel ; Pavard, Stones, Carlos Augusto ; Spence, Jones, Stankovic, Mkhitaryan, Luis Henrique ; Lautaro, Pio Esposito (3-5-2)",
+   "away": "Stolz ; Marcandalli, Otoa, Vasquez ; Sabelli, Frendrup, Sow, Ellertsson ; Meichtry, El Shaarawy ; Osmajic (3-4-2-1)"
+  },
+  "mood": "8e de finale de Coppa Italia à San Siro, replay du match de championnat de samedi.",
+  "sources": [
+   {
+    "label": "Sky Sport",
+    "url": "https://sport.sky.it/calcio/coppa-italia/2026/11/30/inter-genoa-probabili-formazioni-ottavi"
+   },
+   {
+    "label": "Il Nerazzurro",
+    "url": "https://www.ilnerazzurro.it/inter-genoa-coppa-italia-probabili-formazioni-esposito-e-stankovic-dal-1-rientra-stones-chivu-cambia-cosi/"
+   }
+  ]
+ },
+ "Stuttgart - Dynamo Dresde": {
+  "date": "2026-12-01",
+  "adj": -1,
+  "short": "Stuttgart sans Spalt, Stiller incertain ; série de 3 matchs sans victoire ; Dresde avec plusieurs absents",
+  "absents": {
+   "home": [
+    "Spalt",
+    "Diehl",
+    "Stiller (incertain)"
+   ],
+   "away": [
+    "Ezeh",
+    "Herrmann",
+    "Bünning",
+    "K. Schmidt",
+    "Fröling (maladie)",
+    "Rapp (incertain)"
+   ]
+  },
+  "lineups": {
+   "home": "Possible Bredlow au but, Pejcinovic en pointe (3-4-3 ou 4-2-3-1)",
+   "away": ""
+  },
+  "mood": "8e de finale de DFB-Pokal ; Stuttgart (vainqueur 2025) reste sur trois matchs sans victoire.",
+  "sources": [
+   {
+    "label": "Bulinews",
+    "url": "https://bulinews.com/vfb-stuttgart-dynamo-dresden-preview-team-news-and-predicted-lineups"
+   },
+   {
+    "label": "SWR Sport",
+    "url": "https://www.swr.de/sport/fussball/vfb-stuttgart-dresden-100.html"
+   },
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/stuttgart/dfb-pokal/preview/stuttgart-vs-dynamo-dresden-prediction-team-news-lineups_610139.html"
+   }
+  ]
+ },
+ "Borussia M'gladbach - Darmstadt": {
+  "date": "2026-12-01",
+  "adj": 0,
+  "short": "Gladbach sans Leopold, Leszczynski, Hashioka, Ullrich, Sander (suspendu) ; Darmstadt sans Marseiler",
+  "absents": {
+   "home": [
+    "Leopold",
+    "Leszczynski",
+    "Hashioka",
+    "Ullrich",
+    "Sander (suspendu)",
+    "Hack (touché)"
+   ],
+   "away": [
+    "Marseiler"
+   ]
+  },
+  "lineups": {
+   "home": "Batz ; Diks, Itakura, Chiarodia ; Scally, Uno, Neuhaus, Castrop ; Honorat, Mohya ; Machino (probable)",
+   "away": ""
+  },
+  "mood": "8e de finale de DFB-Pokal contre un club de 2. Bundesliga ; Batz installé n°1 au but.",
+  "sources": [
+   {
+    "label": "Gladbachtotal",
+    "url": "https://www.gladbachtotal.de/gladbach-vs-darmstadt-aufstellung-wer-darf-im-dfb-pokal-von-beginn-an-ran/"
+   },
+   {
+    "label": "Nachschlagewerk",
+    "url": "https://fussball-nachschlagewerk.de/turniere/dfb-pokal/borussia-moenchengladbach-darmstadt-98-dfb-pokal-achtelfinale/"
+   }
+  ]
+ },
+ "Coventry - Ipswich": {
+  "date": "2026-12-01",
+  "adj": 0,
+  "short": "Coventry sans Awoniyi, Eccles, Amenda, Woolfenden, Wright ; Ipswich au complet mais sans victoire en 6 matchs",
+  "absents": {
+   "home": [
+    "Awoniyi",
+    "Eccles",
+    "Amenda",
+    "Woolfenden",
+    "Wright"
+   ],
+   "away": []
+  },
+  "lineups": {
+   "home": "Rushworth ; Ewijk, Thomas, Pinnock, Mfuni ; Torp, Grimes ; Sakamoto, Rudoni, Gboho ; Cherif (probable, Sports Mole)",
+   "away": "Scherpen ; Davis, O'Shea, Diop… (probable, Sports Mole)"
+  },
+  "mood": "Premier League ; Coventry sort d'un 0-3 contre Leeds, Ipswich est sans victoire en 6 journées.",
+  "sources": [
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/coventry-city/team-news/coventry-city-vs-ipswich-town-injury-suspension-list-predicted-xis_610151.html"
+   },
+   {
+    "label": "Kings of Anglia",
+    "url": "https://www.kingsofanglia.com/news/26775197.ipswich-town-injuries-update-ahead-coventry-city-clash/"
+   }
+  ]
  }
 }
