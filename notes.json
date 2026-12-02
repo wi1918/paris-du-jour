@@ -1,231 +1,5 @@
 {
  "_info": "Notes de contexte recherchées sur le web (absences, compos, ambiance). Clé = nom du match Betclic. 'adj' = ajustement en points de % de la victoire de l'équipe à domicile (borné à ±3 par le script). 'date' = jour du match (UTC). Ne rien inventer : chaque note cite ses sources.",
- "Arsenal - Manchester City": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "Choc au sommet : Arsenal sans Saka (Raya incertain) ; City sans Semenyo, Cherki en question",
-  "absents": {
-   "home": [
-    "Saka",
-    "Zubimendi",
-    "Raya (incertain)"
-   ],
-   "away": [
-    "Semenyo",
-    "Cherki (en question)"
-   ]
-  },
-  "lineups": {
-   "home": "Kepa ; Timber, Konsa, Gabriel, Calafiori ; Rice, Guimaraes ; Madueke, Ødegaard, Eze ; Havertz (4-2-3-1)",
-   "away": "Donnarumma ; Khusanov, Dias, Guehi, O'Reilly ; Anderson, Bouaddi ; Ndiaye, Foden/Cherki, Doku ; Haaland (4-2-3-1)"
-  },
-  "mood": "12e journée de Premier League, Arsenal (champion en titre, leader) reçoit City à l'Emirates.",
-  "sources": [
-   {
-    "label": "Sport.fr",
-    "url": "https://www.sport.fr/football/premier-league-compos-probables-pour-arsenal-manchester-city-dimanche-a-17h30-avec-saka-et-raya-forfaits-cherki-en-question-et-un-choc-au-sommet-1506081.shtm"
-   },
-   {
-    "label": "Arsenal.com",
-    "url": "https://www.arsenal.com/news/preview-arsenal-v-manchester-city-aXLun3X7jvs4"
-   }
-  ]
- },
- "Everton - Liverpool": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "Derby de la Mersey : Everton sans Tarkowski (suspendu) ; Liverpool sans Gakpo, Ekitiké, Bradley, Leoni",
-  "absents": {
-   "home": [
-    "Tarkowski (suspendu)"
-   ],
-   "away": [
-    "Gakpo",
-    "Ekitiké",
-    "Bradley",
-    "Leoni",
-    "Gravenberch (très peu probable)",
-    "Muñoz (incertain, genou)"
-   ]
-  },
-  "lineups": {
-   "home": "Pickford ; O'Brien, Keane, Branthwaite, Mykolenko ; Armstrong, Garner, Röhl, Dewsbury-Hall, Grealish ; Barry",
-   "away": "Alisson ; Araújo, Jacquet, van Dijk, Kerkez ; Mac Allister, Szoboszlai, Barcola, Wirtz, Ngumoha ; Isak"
-  },
-  "mood": "Keane et O'Brien disponibles pour pallier l'absence de Tarkowski ; Grealish de retour.",
-  "sources": [
-   {
-    "label": "Dave Sport",
-    "url": "https://dave.sport/news/everton-liverpool-team-news-november-2026/"
-   },
-   {
-    "label": "Sport.fr",
-    "url": "https://www.sport.fr/football/premier-league-compos-probables-pour-everton-liverpool-dimanche-a-13h00-avec-ekitike-absent-barcola-titulaire-et-grealish-de-retour-mais-pas-dans-le-onze-1506075.shtm"
-   }
-  ]
- },
- "AJ Auxerre - OM": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "12e journée de L1 : Auxerre sans Okoh, Dioussé, Fofana, Namaso, Sy ; OM sans Cornelius ni Emerson, Weah et Kondogbia incertains",
-  "absents": {
-   "home": [
-    "Okoh",
-    "Dioussé",
-    "Fofana",
-    "Namaso",
-    "Sy"
-   ],
-   "away": [
-    "Cornelius",
-    "Emerson Palmieri",
-    "Weah (incertain)",
-    "Kondogbia (incertain)"
-   ]
-  },
-  "lineups": {
-   "home": "Nardi ; Diomandé, Siwe, Tuanzebe ; Senaya, Ahamada, Danois, Oppegard ; Faivre, Archer, Labeau-Lascary",
-   "away": "De Lange ; Weah (ou Bezahaf), Egan-Riley, Aguerd, Garcia ; Nnadi, Højbjerg ; Harit, Abdelli, Paixão ; Gouiri"
-  },
-  "mood": "L'OM vient de perdre contre Le Mans puis de battre Levski Sofia en C3 ; calendrier resserré.",
-  "sources": [
-   {
-    "label": "FCM",
-    "url": "https://www.footballclubdemarseille.fr/om-actualites/auxerre-om-compositions-probables-scenario-29-novembre-2026.html"
-   },
-   {
-    "label": "Sport.fr",
-    "url": "https://www.sport.fr/football/ligue-1-compos-probables-pour-auxerre-om-dimanche-a-15h-avec-weah-en-doute-hojbjerg-en-soutien-et-un-auxerre-qui-cherche-lexploit-1506066.shtm"
-   }
-  ]
- },
- "Feyenoord - Ajax Amsterdam": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "Feyenoord sans St. Juste, Nieuwkoop, Beelen, Bos, Wessels ; Ajax sans Mokio et Dolberg",
-  "absents": {
-   "home": [
-    "St. Juste",
-    "Nieuwkoop",
-    "Beelen",
-    "Bos",
-    "Wessels",
-    "Moder (incertain)"
-   ],
-   "away": [
-    "Mokio",
-    "Dolberg",
-    "Adingra (incertain)",
-    "Tsygankov (incertain)"
-   ]
-  },
-  "lineups": {
-   "home": "Kastenmeier ; Read, Kraaijeveld, Watanabe, Mármol ; Zechiël, Targhalline, Vanhoutte ; Hadj Moussa, Ferri, Valente",
-   "away": "Ter Stegen ; Rosa, Bouwman, Baas, Wijndal ; Bissouma, Amrabat, Klaassen ; Bounida, Arokodare, Gloukh"
-  },
-  "mood": "Feyenoord n'a plus gagné depuis fin octobre (5 défaites sur les 7 derniers matchs officiels) et encaisse depuis 9 matchs.",
-  "sources": [
-   {
-    "label": "Eurosport NL",
-    "url": "https://www.eurosport.nl/weddenschappen/voorspellingen/feyenoord-vs-ajax-voorspelling-tips-en-odds-29-11-26/"
-   },
-   {
-    "label": "Opstelling Vandaag",
-    "url": "https://opstellingvandaag.nl/eredivisie/feyenoord-ajax-29-11-2026/"
-   }
-  ]
- },
- "Borussia Dortmund - Bayer Leverkusen": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "BVB sans Can, Inácio, Konstantelias, Lerma ; Leverkusen sans Eichhorn et Terrier",
-  "absents": {
-   "home": [
-    "Can (croisés)",
-    "Inácio (ménisque)",
-    "Konstantelias (croisés)",
-    "Lerma (musculaire)"
-   ],
-   "away": [
-    "Eichhorn",
-    "Terrier (musculaire)"
-   ]
-  },
-  "lineups": {
-   "home": "Kobel ; Gadou, Anton, Schlotterbeck, Svensson ; Karetsas, Bellingham, Veerman, Nmecha, Beier ; Guirassy",
-   "away": "Flekken ; Quansah, Tapsoba, Medina, Gutiérrez ; Fernández, García ; Tella, Maza, Moreira ; Schick"
-  },
-  "mood": "",
-  "sources": [
-   {
-    "label": "Bundesliga.com",
-    "url": "https://www.bundesliga.com/de/bundesliga/news/voraussichtliche-aufstellungen-11-spieltag-ausfalle-verletzungen-sperren-40151"
-   },
-   {
-    "label": "BVB.de",
-    "url": "https://www.bvb.de/de/de/aktuelles/news/news.html/2026/11/27/Kovac-vor-Leverkusen-Gegen-Dortmund-ist-es-schwierig-zu-spielen.html"
-   }
-  ]
- },
- "OL - AS Monaco": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "OL privé de six joueurs (Morton, Sulc, Ouédraogo, Bidstrup, Mata, Duranville) ; Openda de retour sur le banc",
-  "absents": {
-   "home": [
-    "Morton",
-    "Sulc",
-    "Ouédraogo",
-    "Bidstrup",
-    "Mata",
-    "Duranville"
-   ],
-   "away": []
-  },
-  "lineups": {
-   "home": "Greif ; Athekame, Bacher, Niakhaté, Abner ; Nartey, Tessmann, Tolisso ; Nuamah, Merah, Nakamura",
-   "away": ""
-  },
-  "mood": "Openda de retour mais devrait entrer en cours de jeu ; Vicens vise la durée.",
-  "sources": [
-   {
-    "label": "Ouest-France Madeinfoot",
-    "url": "https://madeinfoot.ouest-france.fr/infos/article-ol-six-absents-dans-le-groupe-lyonnais-pour-la-reception-de-l-as-monaco-547366.html"
-   },
-   {
-    "label": "Ligue1.com",
-    "url": "https://ligue1.com/fr/articles/l1_article_5704-les-compositions-probables-ligue-1-2026-2027"
-   }
-  ]
- },
- "FC Porto - Sporting Portugal": {
-  "date": "2026-11-29",
-  "adj": 0,
-  "short": "Clássico : Porto sans Smalling, Vasco Sousa et Gabri Mec ; Sporting à effectif complet",
-  "absents": {
-   "home": [
-    "Chris Smalling",
-    "Vasco Sousa",
-    "Gabri Mec"
-   ],
-   "away": []
-  },
-  "lineups": {
-   "home": "Diogo Costa ; Alberto Costa, Kiwior, Bednarek, Zaidu ; Rosário, Froholdt, Gabri Veiga ; Pepê, André Silva, Pietuszewski",
-   "away": "Kaique ; Fresneda, Quaresma, Inácio, Maxi Araújo ; Silas, Altimira, Doumbia ; Catamo, Suárez, Irankunda"
-  },
-  "mood": "",
-  "sources": [
-   {
-    "label": "Maisfutebol",
-    "url": "https://maisfutebol.iol.pt/liga/fc-porto/fc-porto-tres-ausentes-no-ultimo-treino-antes-do-classico-com-o-sporting"
-   },
-   {
-    "label": "Zerozero",
-    "url": "https://www.zerozero.pt/noticias/fc-porto-x-sporting-antevisao-ausencias-e-onzes-provaveis/1272085"
-   }
-  ]
- },
  "Cagliari - Milan AC": {
   "date": "2026-11-30",
   "adj": 0,
@@ -578,6 +352,279 @@
    {
     "label": "Kings of Anglia",
     "url": "https://www.kingsofanglia.com/news/26775197.ipswich-town-injuries-update-ahead-coventry-city-clash/"
+   }
+  ]
+ },
+ "Real Sociedad - Real Madrid": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Real sans Bellingham (suspendu), Rodrygo, Asencio, Endrick ; Sociedad sans Aramburu (suspendu)",
+  "absents": {
+   "home": [
+    "Aramburu (suspendu)",
+    "Barrenetxea",
+    "Herrera",
+    "Odriozola"
+   ],
+   "away": [
+    "Bellingham (suspendu)",
+    "Rodrygo",
+    "Raúl Asencio",
+    "Endrick"
+   ]
+  },
+  "lineups": {
+   "home": "Remiro ; Héctor Fort, Sergio Gómez, Jon Martín, Sarr ; Gorrotxategi, Sučić, Soler, Óskarsson, Oyarzabal, Guedes (4-4-2)",
+   "away": "Courtois ; Valverde, Konaté, Huijsen, Cucurella ; Tchouaméni, Bernardo Silva ; Diomandé, Güler, Vinícius ; Mbappé"
+  },
+  "mood": "Match de la 23e journée de Liga à Anoeta, compos annoncées par AS.",
+  "sources": [
+   {
+    "label": "AS.com (alignements)",
+    "url": "https://as.com/resultados/futbol/primera/2026_2027/directo/regular_a_23_6a4496c62a82e89/alineaciones/"
+   },
+   {
+    "label": "Le Journal du Real",
+    "url": "https://lejournaldureal.fr/2026/12/01/sociedad-real-madrid-compo"
+   }
+  ]
+ },
+ "Barcelone - Atlético Madrid": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Choc au sommet : Barça sans De Jong et Fermín ; Atlético sans Pubill, Lookman, Sørloth",
+  "absents": {
+   "home": [
+    "De Jong (mollet)",
+    "Fermín (suspendu)",
+    "Espart",
+    "Bardghji"
+   ],
+   "away": [
+    "Pubill (suspendu)",
+    "Lookman",
+    "Sørloth"
+   ]
+  },
+  "lineups": {
+   "home": "Joan García ; Eric García, Cubarsí, Martín, Cancelo ; Rodri, Pedri ; Yamal, Olmo, Gordon ; Raphinha",
+   "away": "Oblak ; Llorente, Le Normand, Hancko, Grimaldo ; G. Simeone, Barrios, Koke, Baena ; Lee, Álvarez"
+  },
+  "mood": "Barcelone leader de Liga avec 5 points d'avance sur l'Atlético et 6 sur le Real.",
+  "sources": [
+   {
+    "label": "Sport.fr",
+    "url": "https://www.sport.fr/football/barca-atletico-madrid-les-compos-probables-avec-yamal-et-raphinha-1507061.shtm"
+   },
+   {
+    "label": "SI.com (blessés et suspendus)",
+    "url": "https://www.si.com/es-us/lesionados-y-sancionados-del-partido-entre-el-barcelona-y-el-atletico-de-madrid-2-12-2026"
+   }
+  ]
+ },
+ "Manchester City - Leeds": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "City sans Semenyo (genou) ; Leeds sans Bogle (suspendu) et Mateo Joseph",
+  "absents": {
+   "home": [
+    "Semenyo (genou)"
+   ],
+   "away": [
+    "Bogle (suspendu)",
+    "Mateo Joseph (genou)"
+   ]
+  },
+  "lineups": {
+   "home": "Donnarumma ; Nunes, Guehi, Dias, Gvardiol ; Bouaddi, Anderson ; Ndiaye, Fernandez, Doku ; Haaland",
+   "away": "Trafford ; Rodon, Elvedi, Muharemovic ; Justin, Tanaka, Ampadu, Gudmundsson ; Longstaff, Okafor ; Calvert-Lewin"
+  },
+  "mood": "Premier League, City à l'Etihad après le choc contre Arsenal.",
+  "sources": [
+   {
+    "label": "Sports Mole (preview)",
+    "url": "https://www.sportsmole.co.uk/football/man-city/preview/man-city-vs-leeds-prediction-team-news-lineups_610174.html"
+   },
+   {
+    "label": "Sports Mole (absents)",
+    "url": "https://www.sportsmole.co.uk/football/man-city/injury-news/team-news/man-city-vs-leeds-injury-suspension-list-predicted-xis_610176.html"
+   }
+  ]
+ },
+ "Liverpool - Sunderland": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Liverpool amoindri (Bradley, Ekitiké, Leoni out ; Gakpo, Gravenberch incertains) ; Sunderland avec nombreux absents",
+  "absents": {
+   "home": [
+    "Bradley",
+    "Ekitiké",
+    "Leoni",
+    "Gakpo (incertain)",
+    "Gravenberch (incertain)"
+   ],
+   "away": [
+    "Meunier",
+    "Le Fée",
+    "Xhaka",
+    "Brobbey",
+    "Diarra",
+    "Ballard",
+    "Mundle"
+   ]
+  },
+  "lineups": {
+   "home": "Alisson ; Araújo, Jacquet, Van Dijk, Kerkez ; Nyoni, Szoboszlai ; Ngumoha, Wirtz, Muñoz ; Isak",
+   "away": "Roefs ; Mukiele, Danso, O'Nien, Mandava ; Ahoka, Sadiki ; Talbi, Rigg, Hume ; Isidor"
+  },
+  "mood": "Liverpool vise un 5e match sans défaite, à Anfield.",
+  "sources": [
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/liverpool/team-news/liverpool-vs-sunderland-injury-suspension-list-predicted-xis_610251.html"
+   },
+   {
+    "label": "Liverpool FC",
+    "url": "https://www.liverpoolfc.com/news/liverpool-sunderland-team-news-premier-league"
+   }
+  ]
+ },
+ "Chelsea - Crystal Palace": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Chelsea sans R. James, João Pedro, Lacroix, Hato, Gittens ; Palace sans Sarr, Riad, Tomiyasu",
+  "absents": {
+   "home": [
+    "Reece James",
+    "João Pedro",
+    "Lacroix",
+    "Hato",
+    "Gittens"
+   ],
+   "away": [
+    "Ismaïla Sarr",
+    "Riad",
+    "Tomiyasu",
+    "Disasi (inéligible)"
+   ]
+  },
+  "lineups": {
+   "home": "Martinez ; Acheampong, Fofana, Colwill, Chavarria ; Caicedo, Henderson ; Neto, Palmer, Rogers ; Emegha",
+   "away": "Henderson ; Mingueza, Canvot, Richards, Mitchell ; Wharton, Timber ; McNeil, Kamada, Pino ; Mateta"
+  },
+  "mood": "Chelsea sur trois défaites de suite et sorti de la première moitié du classement ; Palace dernier.",
+  "sources": [
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/chelsea/injury-news/team-news/chelsea-vs-crystal-palace-injury-suspension-list-predicted-xis_610185.html"
+   },
+   {
+    "label": "Chelsea FC",
+    "url": "https://www.chelseafc.com/en/news/article/all-you-need-to-know-chelsea-vs-crystal-palace-021226?ssoc=1"
+   }
+  ]
+ },
+ "Newcastle - Manchester United": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Newcastle sans Joelinton ; United sans Baleba, Ugarte, Šeško, Maguire (suspendu)",
+  "absents": {
+   "home": [
+    "Joelinton",
+    "Jaouen",
+    "Fernandez-Pardo",
+    "Steur (incertain)"
+   ],
+   "away": [
+    "Baleba",
+    "Ugarte",
+    "Šeško",
+    "Maguire (suspendu)",
+    "Rashford (incertain)",
+    "Mazraoui (incertain)"
+   ]
+  },
+  "lineups": {
+   "home": "Hornicek ; Livramento, Thiaw, Burn, Hall ; Gonzalez, Ramsey ; Elanga, Wissa, Barnes ; Osula",
+   "away": "Lammens ; Dalot, Yoro, De Ligt, Shaw ; Mainoo, Tielemans ; Mbeumo, Fernandes, Cunha ; Zirkzee"
+  },
+  "mood": "Premier League à St James' Park.",
+  "sources": [
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/newcastle-united/injury-news/team-news/newcastle-vs-man-utd-injury-suspension-list-predicted-xis_610178.html"
+   },
+   {
+    "label": "Sports Mole (preview)",
+    "url": "https://www.sportsmole.co.uk/football/newcastle-united/preview/newcastle-vs-man-utd-prediction-team-news-lineups_610227.html"
+   }
+  ]
+ },
+ "Brentford - Arsenal": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Arsenal sans Saka et Zubimendi (Rice incertain) ; Brentford sans Wilson, Hickey, Collins, Thiago (suspendu)",
+  "absents": {
+   "home": [
+    "Wilson",
+    "Hickey",
+    "Collins",
+    "Henry",
+    "Furo",
+    "Thiago (suspendu)",
+    "Yarmoliuk (incertain)"
+   ],
+   "away": [
+    "Saka",
+    "Zubimendi",
+    "Rice (incertain)"
+   ]
+  },
+  "lineups": {
+   "home": "Kelleher ; Kayode, van den Berg, Ajer, Lewis-Potter ; Sangaré, Janelt ; Ouattara, Damsgaard, Anthony ; Schade (4-2-3-1)",
+   "away": "Raya ; White, Konsa, Gabriel, Hincapié ; Lewis-Skelly, Guimaraes ; Madueke, Ødegaard, Tzolis ; Havertz (4-2-3-1)"
+  },
+  "mood": "Arsenal, champion en titre, se déplace chez Brentford.",
+  "sources": [
+   {
+    "label": "Sports Mole",
+    "url": "https://www.sportsmole.co.uk/football/arsenal/injury-news/team-news/brentford-vs-arsenal-injury-suspension-list-predicted-xis_610219.html"
+   },
+   {
+    "label": "SI.com",
+    "url": "https://www.si.com/soccer/brentford-vs-arsenal-predicted-lineups-12-2-26"
+   }
+  ]
+ },
+ "Bayer Leverkusen - RB Leipzig": {
+  "date": "2026-12-02",
+  "adj": 0,
+  "short": "Coupe d'Allemagne : Leverkusen sans Andrich et Terrier ; Leipzig sans Seiwald (suspendu) et Ouédraogo",
+  "absents": {
+   "home": [
+    "Andrich",
+    "Terrier (cuisse)",
+    "Eichhorn (malade)",
+    "Vázquez (touché)"
+   ],
+   "away": [
+    "Seiwald (suspendu)",
+    "Ouédraogo (blessé)"
+   ]
+  },
+  "lineups": {
+   "home": "Blaswich ; Quansah, Tapsoba, Medina, Gutiérrez ; Fernández, García ; Tella, Tillman, Moreira ; Schick",
+   "away": "Nyland ; Baku, Orbán, Estève, Raum ; Banzuzi, El Aynaoui ; Gruda, Nkunku, Nusa ; Rômulo"
+  },
+  "mood": "Match à élimination directe de DFB-Pokal, Lukeba de retour côté Leipzig.",
+  "sources": [
+   {
+    "label": "Tag24",
+    "url": "https://www.tag24.de/sport/fussball/verein/rb-leipzig/wie-heftig-wird-diese-pokal-schlacht-zweier-spitzenteams-der-bundesliga-3554053"
+   },
+   {
+    "label": "bet365 DE",
+    "url": "https://news.bet365.de/de-de/article/leverkusen-gegen-leipzig-aufstellungen-tv-und-streaming-uebertragung-statistiken-und-prognose/2026120111274814659"
    }
   ]
  }
